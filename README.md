@@ -4,9 +4,7 @@ A local interpretability visualizer for **Gemma 3 270M IT** using Google DeepMin
 
 ## Demo Walkthrough
 
-[Watch the narrated walkthrough (`demo/gemma-scope-2-lens-demo.mp4`)](https://github.com/imdigitalashish/gemma-scope-lens/raw/main/demo/gemma-scope-2-lens-demo.mp4)
-
-<video src="https://github.com/imdigitalashish/gemma-scope-lens/raw/main/demo/gemma-scope-2-lens-demo.mp4" controls width="100%"></video>
+https://github.com/user-attachments/assets/1e7ded70-b969-412c-afad-6ddf9f6e441e
 
 ## Features
 
