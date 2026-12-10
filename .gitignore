@@ -1,0 +1,13 @@
+# Dependencies
+frontend/node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build output
+frontend/dist/
+
+# OS / Editor
+.DS_Store
+*.log
